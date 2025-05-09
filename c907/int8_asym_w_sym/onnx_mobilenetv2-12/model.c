@@ -1,6 +1,7 @@
 /* auto generate by HHB_VERSION 3.0.26-beta */
 
 #include <csi_nn.h>
+#include <shl_utils.h>
 
 void *csinn_(char *params_base) {
   struct csinn_session *sess = csinn_alloc_session();

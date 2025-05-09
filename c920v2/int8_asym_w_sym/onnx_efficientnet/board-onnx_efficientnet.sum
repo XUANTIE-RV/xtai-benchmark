@@ -1,0 +1,422 @@
+csinn_session_run execution time: 5558.26025ms, FPS=0.17991
+Run graph execution time: 5592.89307ms, FPS=0.17880
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x7fd650
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5236.77197ms, FPS=0.19096
+Run graph execution time: 5237.22705ms, FPS=0.19094
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x7fdd60
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5241.50977ms, FPS=0.19078
+Run graph execution time: 5241.95996ms, FPS=0.19077
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x7fe150
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5241.86621ms, FPS=0.19077
+Run graph execution time: 5242.31055ms, FPS=0.19076
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x7fe540
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5229.45850ms, FPS=0.19122
+Run graph execution time: 5229.89697ms, FPS=0.19121
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x7fe930
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5219.75195ms, FPS=0.19158
+Run graph execution time: 5220.19287ms, FPS=0.19156
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x803e60
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5254.09863ms, FPS=0.19033
+Run graph execution time: 5254.51514ms, FPS=0.19031
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804250
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5219.06348ms, FPS=0.19161
+Run graph execution time: 5219.49805ms, FPS=0.19159
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5226.48975ms, FPS=0.19133
+Run graph execution time: 5226.94336ms, FPS=0.19132
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5217.34814ms, FPS=0.19167
+Run graph execution time: 5217.79150ms, FPS=0.19165
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5246.77637ms, FPS=0.19059
+Run graph execution time: 5247.21777ms, FPS=0.19058
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5233.21680ms, FPS=0.19109
+Run graph execution time: 5233.65625ms, FPS=0.19107
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5233.08398ms, FPS=0.19109
+Run graph execution time: 5233.52441ms, FPS=0.19108
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5222.80859ms, FPS=0.19147
+Run graph execution time: 5223.25098ms, FPS=0.19145
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5247.96826ms, FPS=0.19055
+Run graph execution time: 5248.40869ms, FPS=0.19053
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5241.68359ms, FPS=0.19078
+Run graph execution time: 5242.13525ms, FPS=0.19076
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5218.98193ms, FPS=0.19161
+Run graph execution time: 5219.42139ms, FPS=0.19159
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5245.88525ms, FPS=0.19063
+Run graph execution time: 5246.32568ms, FPS=0.19061
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5248.14893ms, FPS=0.19054
+Run graph execution time: 5248.60547ms, FPS=0.19053
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5241.09033ms, FPS=0.19080
+Run graph execution time: 5241.53125ms, FPS=0.19078
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+csinn_session_run execution time: 5233.14160ms, FPS=0.19109
+Run graph execution time: 5233.55420ms, FPS=0.19107
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x7d5010
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x804640
+The max_value of output: 6.118939
+The min_value of output: -3.681735
+The mean_value of output: -0.632118
+The std_value of output: 1.821630
+ ============ top5: ===========
+292: 6.118939
+384: 5.600385
+286: 5.185542
+947: 4.303999
+371: 4.044723
+The number of run: 21
+Run graph average execution time: 5235.39893ms, FPS=0.19101

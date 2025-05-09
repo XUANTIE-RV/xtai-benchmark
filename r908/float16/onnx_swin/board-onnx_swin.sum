@@ -1,0 +1,212 @@
+csinn_session_run execution time: 40969.49609ms, FPS=0.02441
+Run graph execution time: 41044.91797ms, FPS=0.02436
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x37feb0
+csinn_session_run execution time: 40758.85938ms, FPS=0.02453
+Run graph execution time: 40759.51562ms, FPS=0.02453
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 41281.70312ms, FPS=0.02422
+Run graph execution time: 41282.37109ms, FPS=0.02422
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40809.33984ms, FPS=0.02450
+Run graph execution time: 40809.99609ms, FPS=0.02450
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40741.82422ms, FPS=0.02454
+Run graph execution time: 40742.48438ms, FPS=0.02454
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40753.08203ms, FPS=0.02454
+Run graph execution time: 40753.73828ms, FPS=0.02454
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40753.66406ms, FPS=0.02454
+Run graph execution time: 40754.32031ms, FPS=0.02454
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40778.37500ms, FPS=0.02452
+Run graph execution time: 40779.03125ms, FPS=0.02452
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40744.61719ms, FPS=0.02454
+Run graph execution time: 40745.26562ms, FPS=0.02454
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40758.49609ms, FPS=0.02453
+Run graph execution time: 40759.16406ms, FPS=0.02453
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 41312.95703ms, FPS=0.02421
+Run graph execution time: 41313.62891ms, FPS=0.02421
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40763.46484ms, FPS=0.02453
+Run graph execution time: 40764.12109ms, FPS=0.02453
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40753.05859ms, FPS=0.02454
+Run graph execution time: 40753.69922ms, FPS=0.02454
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40753.31641ms, FPS=0.02454
+Run graph execution time: 40753.98047ms, FPS=0.02454
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40754.07812ms, FPS=0.02454
+Run graph execution time: 40754.72656ms, FPS=0.02454
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40756.38281ms, FPS=0.02454
+Run graph execution time: 40757.04297ms, FPS=0.02454
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40762.00391ms, FPS=0.02453
+Run graph execution time: 40762.67969ms, FPS=0.02453
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40752.32422ms, FPS=0.02454
+Run graph execution time: 40752.99609ms, FPS=0.02454
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 41312.00391ms, FPS=0.02421
+Run graph execution time: 41312.64844ms, FPS=0.02421
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40750.79688ms, FPS=0.02454
+Run graph execution time: 40751.48047ms, FPS=0.02454
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+csinn_session_run execution time: 40735.46484ms, FPS=0.02455
+Run graph execution time: 40736.12891ms, FPS=0.02455
+
+=== tensor info ===
+shape: 1 3 224 224 
+data pointer: 0x336090
+
+=== tensor info ===
+shape: 1 1000 
+data pointer: 0x3826a0
+The number of run: 21
+Run graph average execution time: 40839.95312ms, FPS=0.02449
